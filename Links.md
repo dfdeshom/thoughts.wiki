@@ -1,0 +1,1 @@
+Big Data book: http://haifengl.github.io/bigdata/
